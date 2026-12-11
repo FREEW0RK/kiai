@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">Roadmap | Kiaʻi</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://freew0rk.github.io/kiai/img/guardians/moa.webp"><meta data-rh="true" name="twitter:image" content="https://freew0rk.github.io/kiai/img/guardians/moa.webp"><meta data-rh="true" property="og:url" content="https://freew0rk.github.io/kiai/docs/roadmap"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="referrer" content="no-referrer"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Roadmap | Kiaʻi"><meta data-rh="true" name="description" content="What is built, what comes next, and the ideas further out."><meta data-rh="true" property="og:description" content="What is built, what comes next, and the ideas further out."><link data-rh="true" rel="icon" href="/kiai/img/favicon.svg"><link data-rh="true" rel="canonical" href="https://freew0rk.github.io/kiai/docs/roadmap"><link data-rh="true" rel="alternate" href="https://freew0rk.github.io/kiai/docs/roadmap" hreflang="en"><link data-rh="true" rel="alternate" href="https://freew0rk.github.io/kiai/docs/roadmap" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Roadmap","item":"https://freew0rk.github.io/kiai/docs/roadmap"}]}</script><link rel="stylesheet" href="/kiai/assets/css/styles.b2a3cf49.css">
-<script src="/kiai/assets/js/runtime~main.f8c6cb8c.js" defer="defer"></script>
-<script src="/kiai/assets/js/main.5490f0e8.js" defer="defer"></script>
+<script src="/kiai/assets/js/runtime~main.992ee4f4.js" defer="defer"></script>
+<script src="/kiai/assets/js/main.188013d4.js" defer="defer"></script>
 </head>
 <body>
 <svg style="display: none;"><defs>
@@ -25,25 +25,32 @@
 <li class="">Your reasons, the people you can reach, and an honest page on stronger help.</li>
 <li class="">Answering from the notification, a running session on the lock screen and Dynamic Island or as an ongoing notification.</li>
 <li class="">iPhone: Shortcuts actions and Kiaʻi in Safari.</li>
-<li class="">iPhone, built and in review (not yet merged): the guardian in front of apps through Screen Time.</li>
+<li class="">iPhone: the guardian in front of apps through Screen Time. Built, but it needs Apple’s Family Controls permission and a real iPhone, so no shield has been seen yet.</li>
+<li class="">A Quiet window over apps on Android, and an iPhone guide for a time-of-day check.</li>
+<li class="">The first run as a short story, with a slider for how readily the guardian steps in (Android).</li>
+<li class=""><strong>A small AI on the phone, on Android.</strong> A 2.1 GB model of our own, trained from a large one, is the download in test builds. On fresh test sentences it got 43 of 48 right, and no unsafe answer got past its checks. It downloads only when you start it, is checked piece by piece, and picks up again after a dropped connection. Tested on the Android emulator only; the offer stays off in release builds until it has run on a real phone. See <a class="" href="/kiai/docs/ai-on-the-phone">the AI on the phone</a>.</li>
+<li class=""><strong>Two looks for each guardian: Drawing or 3D.</strong> One switch, drawings by default. Moa’s 3D look is a realistic chicken that breathes, hops and cheers; Tula’s is a natural young woman in a white gown with small soft wings, who breathes, blinks and moves her wings. See <a class="" href="/kiai/docs/guardians">Guardians</a>.</li>
+<li class=""><strong>A happier guardian</strong>: it gets a little happier when you do what you set out to do, and it never gets sadder. One switch turns it off.</li>
+<li class=""><strong>Sounds for each guardian</strong>: Moa clucks, Tula has a soft chime. One switch in the first run and in Settings turns them off. Over other apps, a sound never plays at a moment of care.</li>
 <li class="">English and German (newer screens in English only for now).</li>
-<li class="">The local-model experiment on the Mac. No model passed.</li>
+<li class="">2,648 app tests, all passing.</li>
 </ul>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="next">Next<a href="#next" class="hash-link" aria-label="Direct link to Next" title="Direct link to Next" translate="no">​</a></h2>
 <ol>
-<li class=""><strong>Real phones.</strong> Run the full checklist on a real Android phone and a real iPhone: the doctor flow with real Maps, the first run with TalkBack and VoiceOver, real shop and betting apps at checkout, a real restart, the Safari card in a page, the Screen Time shield, and Shortcuts automations.</li>
+<li class=""><strong>Real phones.</strong> The app has never run on a real phone. Run the full checklist on a real Android phone and a real iPhone: the doctor flow with real Maps, the first run with TalkBack and VoiceOver, real shop and betting apps at checkout, a real restart, the Safari card in a page, the Screen Time shield, and Shortcuts automations. Measure the AI on a real 8 GB Android phone: how long it takes to load and answer, memory, heat and battery.</li>
+<li class=""><strong>A few testers.</strong> Friends who use it for a week or two, to answer the open questions below.</li>
+<li class=""><strong>Host the AI download</strong> (a 2.1 GB file) and settle its licence, before the offer can be switched on in a release.</li>
+<li class=""><strong>A test set written by someone else</strong> for the AI, so its results do not rest on sentences we wrote ourselves.</li>
+<li class=""><strong>Store accounts</strong> for Google Play and Apple, and <strong>decide about Google Play</strong>: either declare and explain the checkout helper for Play’s review, or keep it in direct installs only.</li>
 <li class=""><strong>Tune the checkout words</strong> from what real shop and betting apps show.</li>
-<li class=""><strong>Decide about Google Play.</strong> Either declare and explain the checkout helper for Play’s review, or keep it in direct installs only.</li>
-<li class=""><strong>Character art.</strong> Moa’s new look is approved; Tula’s is being drawn. Then animate both so they can replace the drawings made in code.</li>
-<li class=""><strong>The missing pieces from the scenario book:</strong> a Quiet window over apps (only the wing), and an iPhone guide for a time-of-day check.</li>
-<li class=""><strong>A store-ready Android app</strong>: the app icon, a release signing setup, and a store listing that says the same as this site.</li>
+<li class=""><strong>A store-ready app</strong>: the app icon, a release signing setup, and a store listing that says the same as this site.</li>
 </ol>
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="further-out">Further out<a href="#further-out" class="hash-link" aria-label="Direct link to Further out" title="Direct link to Further out" translate="no">​</a></h2>
 <ul>
-<li class=""><strong>A model on the phone</strong>, only when one meets <a class="" href="/kiai/docs/ai-on-the-phone">the bar</a>: the phone’s own model first, else one download you start yourself.</li>
+<li class=""><strong>The AI offer in release builds</strong>, only once the model meets <a class="" href="/kiai/docs/ai-on-the-phone">the whole bar</a> on a real phone: the phone’s own model first where there is one, else the one download you start yourself.</li>
 <li class=""><strong>More guardians</strong> to choose from: a dragon, a whale, a dolphin, or whatever suits you. Same calm behaviour, a different look.</li>
 <li class=""><strong>German</strong> read once by a native speaker, then more languages, after the core is done.</li>
-<li class=""><strong>A sound for each guardian</strong>, off by default.</li>
+<li class=""><strong>A voice for the guardian</strong>, only if you switch it on.</li>
 <li class=""><strong>A pause before replying</strong> in anger: save the reply, decide in ten minutes.</li>
 <li class=""><strong>Patterns you write down yourself</strong>, like headaches or sleep on a few days, shown back as a plain list to take to an appointment. Kiaʻi would not interpret them.</li>
 <li class=""><strong>Gentle food and water reminders</strong>, never calories or weights.</li>
